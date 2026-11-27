@@ -15,6 +15,7 @@ set(NET_UTILS_SOURCES
     PacketDispatcher.cpp
     LocalMP.cpp
     MPInterface.cpp
+    WiiDSBridge.cpp
 )
 
 if (MELONDS_ENABLE_ENET)
